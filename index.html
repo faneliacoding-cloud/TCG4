@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="The Chamber Group — Elite PR & Cultural Strategy Agency. We don't follow culture. We shape it. Based in New York, serving global icons." />
+    <meta property="og:title" content="The Chamber Group | Elite PR & Cultural Strategy" />
+    <meta property="og:description" content="We don't follow culture. We shape it." />
+    <title>The Chamber Group | Elite PR &amp; Cultural Strategy Agency</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=Cinzel:wght@400;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- PAGE LOADER -->
+    <div class="loader" id="pageLoader">
+        <div class="loader__inner">
+            <div class="loader__logo">TCG</div>
+            <div class="loader__bar"><div class="loader__fill"></div></div>
+        </div>
+    </div>
+
+    <!-- NAV -->
+    <nav class="nav" id="mainNav">
+        <div class="nav__inner">
+            <a href="#hero" class="nav__logo" aria-label="The Chamber Group Home">
+                <img src="logo.png" alt="The Chamber Group" class="nav__logo-img" />
+            </a>
+            <ul class="nav__links" id="navLinks">
+                <li><a href="#about" class="nav__link">About</a></li>
+                <li><a href="#services" class="nav__link">Services</a></li>
+                <li><a href="#work" class="nav__link">Work</a></li>
+                <li><a href="#clients" class="nav__link">Clients</a></li>
+                <li><a href="#media" class="nav__link">Media</a></li>
+                <li><a href="#contact" class="nav__link nav__link--cta">Start Your Campaign</a></li>
+            </ul>
+            <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <canvas class="hero__canvas" id="heroCanvas"></canvas>
+        <div class="hero__bg">
+            <img src="img-marketing-bg.png" alt="" aria-hidden="true" class="hero__img" id="heroImg" />
+            <div class="hero__overlay"></div>
+            <div class="hero__grain"></div>
+        </div>
+        <div class="hero__content">
+            <p class="hero__eyebrow reveal-hero" id="heroEyebrow">— New York · Est. 2006 · Full-Service PR &amp; Cultural Strategy</p>
+            <h1 class="hero__headline" id="heroHeadline">
+                <span class="hero__line" data-text="We Don't Follow">We Don't Follow</span>
+                <span class="hero__line hero__line--gold" data-text="Culture.">Culture.</span>
+                <span class="hero__line" data-text="We Shape It.">We Shape It.</span>
+            </h1>
+            <p class="hero__sub reveal-hero">Music &nbsp;·&nbsp; Film &nbsp;·&nbsp; Fashion &nbsp;·&nbsp; Sports &nbsp;·&nbsp; Fortune 500</p>
+            <div class="hero__ctas reveal-hero">
+                <a href="#contact" class="btn btn--gold magnetic" id="heroCta1">Start Your Campaign</a>
+                <button class="btn btn--reel magnetic" id="reelBtn" aria-label="Watch our reel">
+                    <span class="reel-icon">▶</span>
+                    Watch the Reel
+                </button>
+            </div>
+            <div class="hero__stats reveal-hero">
+                <div class="hero__stat"><span class="hero__stat-num" data-count="500">0</span><span class="hero__stat-plus">+</span><span class="hero__stat-label">Campaigns</span></div>
+                <div class="hero__stat-divider"></div>
+                <div class="hero__stat"><span class="hero__stat-num" data-count="20">0</span><span class="hero__stat-plus">+</span><span class="hero__stat-label">Years</span></div>
+                <div class="hero__stat-divider"></div>
+                <div class="hero__stat"><span class="hero__stat-num" data-count="15">0</span><span class="hero__stat-plus">B+</span><span class="hero__stat-label">Impressions</span></div>
+                <div class="hero__stat-divider"></div>
+                <div class="hero__stat"><span class="hero__stat-num" data-count="6">0</span><span class="hero__stat-plus"></span><span class="hero__stat-label">Verticals</span></div>
+            </div>
+        </div>
+        <div class="hero__scroll-hint">
+            <span class="scroll-line"></span>
+            <span class="scroll-label">Scroll</span>
+        </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+            <span>Music</span><span class="dot">◆</span>
+            <span>Film</span><span class="dot">◆</span>
+            <span>Television</span><span class="dot">◆</span>
+            <span>Fashion</span><span class="dot">◆</span>
+            <span>Sports</span><span class="dot">◆</span>
+            <span>Cultural Strategy</span><span class="dot">◆</span>
+            <span>Brand Alignment</span><span class="dot">◆</span>
+            <span>Red Carpet</span><span class="dot">◆</span>
+            <span>Event Production</span><span class="dot">◆</span>
+            <span>Fortune 500</span><span class="dot">◆</span>
+            <span>Music</span><span class="dot">◆</span>
+            <span>Film</span><span class="dot">◆</span>
+            <span>Television</span><span class="dot">◆</span>
+            <span>Fashion</span><span class="dot">◆</span>
+            <span>Sports</span><span class="dot">◆</span>
+            <span>Cultural Strategy</span><span class="dot">◆</span>
+            <span>Brand Alignment</span><span class="dot">◆</span>
+            <span>Red Carpet</span><span class="dot">◆</span>
+            <span>Event Production</span><span class="dot">◆</span>
+            <span>Fortune 500</span><span class="dot">◆</span>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="about__bg parallax-bg" data-speed="0.3">
+            <img src="about-story.png" alt="" aria-hidden="true" class="about__bg-img" />
+            <div class="about__bg-overlay"></div>
+        </div>
+        <div class="container about__grid">
+            <div class="about__label reveal">
+                <div class="label-line"></div>
+                <span>Who We Are</span>
+            </div>
+            <div class="about__text reveal">
+                <h2 class="section-title">The Chamber<br /><em>Group.</em></h2>
+                <p class="about__body">We engineer cultural moments that move brands into relevance. The Chamber Group is a full-service public relations and events firm — not for every brand, but for those ready to <strong>own their moment</strong>.</p>
+                <p class="about__body">From <strong>Fortune 500 boardrooms</strong> to <strong>platinum-selling artists</strong> and <strong>world-class athletes</strong>, we architect narratives that don't just get noticed — they define eras. 20+ years of relationships, precision strategy, and zero compromise.</p>
+                <a href="#services" class="btn btn--gold magnetic" style="margin-top:2.5rem;">See What We Do</a>
+            </div>
+            <div class="about__stats reveal">
+                <div class="stat">
+                    <span class="stat__num counter" data-target="500">0</span><span class="stat__plus">+</span>
+                    <span class="stat__label">Campaigns Executed</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__num counter" data-target="20">0</span><span class="stat__plus">+</span>
+                    <span class="stat__label">Years of Influence</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__num counter" data-target="15">0</span><span class="stat__plus">B+</span>
+                    <span class="stat__label">Media Impressions</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__num counter" data-target="40">0</span><span class="stat__plus">+</span>
+                    <span class="stat__label">Roster Names</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOUNDER -->
+    <section class="founder" id="founder">
+        <div class="container founder__inner">
+            <div class="founder__image reveal">
+                <div class="founder__image-frame">
+                    <img src="about-chris-real.png" alt="Chris Chambers – Founder &amp; CEO, The Chamber Group"
+                        class="founder__headshot" />
+                    <div class="founder__image-border"></div>
+                </div>
+                <div class="founder__badge">
+                    <span class="founder__badge-year">Est.</span>
+                    <span class="founder__badge-num">2006</span>
+                </div>
+            </div>
+            <div class="founder__content reveal">
+                <div class="label-group">
+                    <div class="label-line"></div>
+                    <span class="section-eyebrow">Founder &amp; CEO</span>
+                </div>
+                <h2 class="section-title">Chris <em>Chambers</em></h2>
+                <p class="founder__body">As principal of the Chamber Group, Chris Chambers has spent decades doing one thing better than anyone else: finding <em>the way in</em>. Founding his boutique PR firm in 2006 after rising through Mercury Records, EMI, Interscope, and Arista — managing rosters including <strong>Whitney Houston, TLC, Usher, OutKast, Eminem, and P. Diddy</strong> — Chris built The Chamber Group on a singular premise: your story deserves to be told at the highest level.</p>
+                <p class="founder__body">Over 20 years of music PR DNA. A network no run-of-the-mill firm can match. An instinct for cultural timing that is either innate or it isn't.</p>
+                <div class="founder__press">
+                    <a href="https://www.vogue.com/article/5-career-lessons-from-music-pr-maven-chris-chambers"
+                        target="_blank" rel="noopener" class="founder__press-link magnetic">
+                        <span class="founder__press-pub">Vogue</span>
+                        <span>5 Career Lessons from Music PR Maven Chris Chambers</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                    </a>
+                    <a href="https://models.com/mdx/for-chris-chambers-music-and-fashion-stand-as-cultural-pillars/"
+                        target="_blank" rel="noopener" class="founder__press-link magnetic">
+                        <span class="founder__press-pub">Models.com</span>
+                        <span>Music &amp; Fashion as Cultural Pillars</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="label-line"></div>
+                <span class="section-eyebrow">What We Do</span>
+                <h2 class="section-title">Precision-Crafted Strategies<br />for Brands that <em>Refuse to Be Ignored</em></h2>
+            </div>
+            <div class="services__grid">
+
+                <div class="service-card reveal" data-index="0">
+                    <div class="service-card__number">01</div>
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="24" cy="24" r="20"/><path d="M24 4v20l14 8"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Brand Strategy</h3>
+                    <p class="service-card__text">We don't build brands — we build cultural institutions. From positioning to persona, every touchpoint is engineered to command attention and hold it.</p>
+                    <div class="service-card__line"></div>
+                </div>
+
+                <div class="service-card reveal" data-index="1">
+                    <div class="service-card__number">02</div>
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 20h6m0 0a6 6 0 0 1 6 6v8H12v-8a6 6 0 0 1 6-6z"/><circle cx="18" cy="12" r="5"/><path d="M36 20h-4m2 0a5 5 0 0 1 5 5v7H33v-7a5 5 0 0 1 5-5z"/><circle cx="35" cy="12" r="4"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Public Relations</h3>
+                    <p class="service-card__text">Our deep-rooted media relationships translate into placement that matters. We secure narratives in the rooms where decisions are made — Vogue, Rolling Stone, The Times.</p>
+                    <div class="service-card__line"></div>
+                </div>
+
+                <div class="service-card reveal" data-index="2">
+                    <div class="service-card__number">03</div>
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 36L24 8l12 28"/><path d="M16 28h16"/><circle cx="24" cy="8" r="4"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Talent &amp; Celebrity Alignment</h3>
+                    <p class="service-card__text">Access is our currency. We connect brands with the right cultural figures — aligned by values, audience, and timing — to create partnerships that feel inevitable.</p>
+                    <div class="service-card__line"></div>
+                </div>
+
+                <div class="service-card reveal" data-index="3">
+                    <div class="service-card__number">04</div>
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="8" y="20" width="32" height="22" rx="3"/><path d="M16 20V14a8 8 0 0 1 16 0v6"/>
+                            <circle cx="24" cy="31" r="3"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Event Production</h3>
+                    <p class="service-card__text">We don't produce events. We produce moments the culture remembers. Every launch, premiere, and activation integrates Production, PR, and Social from inception — for maximum resonance on-site and online.</p>
+                    <div class="service-card__line"></div>
+                </div>
+
+                <div class="service-card reveal" data-index="4">
+                    <div class="service-card__number">05</div>
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M4 24h40M24 4v40"/><circle cx="24" cy="24" r="18"/>
+                            <ellipse cx="24" cy="24" rx="10" ry="18"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Cultural Marketing</h3>
+                    <p class="service-card__text">From red carpets to Fashion Week front rows, we place our clients at the epicenter of the cultural conversation — at the exact moment it counts. Lifestyle is our language.</p>
+                    <div class="service-card__line"></div>
+                </div>
+
+                <div class="service-card reveal" data-index="5">
+                    <div class="service-card__number">06</div>
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M24 4l5 15h15l-12 9 5 15L24 33l-13 10 5-15L4 19h15z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Crisis &amp; Reputation</h3>
+                    <p class="service-card__text">When stakes are highest, we are most precise. Rapid narrative control, strategic media management, and around-the-clock response — protecting what you've built, at any cost.</p>
+                    <div class="service-card__line"></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW WE WORK -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-header reveal" style="text-align:center; align-items:center;">
+                <div class="label-line" style="margin: 0 auto;"></div>
+                <span class="section-eyebrow">How We Work</span>
+                <h2 class="section-title">From Vision to <em>Cultural Impact</em></h2>
+            </div>
+            <div class="process__track">
+                <div class="process__line"></div>
+                <div class="process__steps">
+
+                    <div class="process-step reveal" data-step="1">
+                        <div class="process-step__node">
+                            <div class="process-step__circle">
+                                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <circle cx="20" cy="14" r="7"/><path d="M6 34c0-7.7 6.3-14 14-14s14 6.3 14 14"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="process-step__content">
+                            <span class="process-step__num">01</span>
+                            <h3 class="process-step__title">Discovery</h3>
+                            <p class="process-step__desc">We immerse ourselves in your world — your brand DNA, target audience, competitive landscape, and untapped cultural white space. No assumptions. All insight.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step reveal" data-step="2">
+                        <div class="process-step__node">
+                            <div class="process-step__circle">
+                                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M8 32l8-12 6 8 5-10 5 14"/><rect x="4" y="4" width="32" height="32" rx="4"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="process-step__content">
+                            <span class="process-step__num">02</span>
+                            <h3 class="process-step__title">Strategy</h3>
+                            <p class="process-step__desc">We architect a bespoke campaign — channel by channel, moment by moment. Every tactic is intentional. Every beat is timed. The strategy is the story before the story.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step reveal" data-step="3">
+                        <div class="process-step__node">
+                            <div class="process-step__circle">
+                                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M6 20l10 10L34 10"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="process-step__content">
+                            <span class="process-step__num">03</span>
+                            <h3 class="process-step__title">Execution</h3>
+                            <p class="process-step__desc">We activate across press, social, events, and partnerships — with the kind of precision that turns timelines into milestones. This is where vision becomes reality.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step reveal" data-step="4">
+                        <div class="process-step__node">
+                            <div class="process-step__circle">
+                                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M10 32V18l10-10 10 10v14M14 32v-8h12v8"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="process-step__content">
+                            <span class="process-step__num">04</span>
+                            <h3 class="process-step__title">Amplification</h3>
+                            <p class="process-step__desc">The campaign doesn't end at launch — it compounds. We measure, adapt, and amplify, ensuring each moment builds toward lasting cultural equity and brand permanence.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CASE STUDIES -->
+    <section class="work" id="work">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="label-line"></div>
+                <span class="section-eyebrow">Case Studies</span>
+                <h2 class="section-title">Work That <em>Defines</em><br />the Conversation</h2>
+                <p class="section-desc">A curated look at the campaigns that moved culture — and what it took to get there.</p>
+            </div>
+            <div class="work__grid">
+
+                <div class="case-card reveal" id="case1">
+                    <div class="case-card__img">
+                        <img src="client-erykah.jpg" alt="Erykah Badu – Vogue Cover Campaign" />
+                        <div class="case-card__img-overlay"></div>
+                    </div>
+                    <div class="case-card__body">
+                        <span class="case-card__cat">Music &nbsp;×&nbsp; Fashion</span>
+                        <h3 class="case-card__title">Erykah Badu<br /><em>× Vogue</em></h3>
+                        <div class="case-card__content">
+                            <div class="case-pillar">
+                                <span class="case-pillar__label">The Challenge</span>
+                                <p>Position Erykah Badu — a neo-soul icon revered for authenticity — within the high-fashion editorial world without diluting her cultural credibility.</p>
+                            </div>
+                            <div class="case-pillar">
+                                <span class="case-pillar__label">The Strategy</span>
+                                <p>We leaned into the paradox: fashion needs Erykah more than she needs fashion. Coordinated Vogue cover shoot timing with a cultural moment in music, creating mutual elevation.</p>
+                            </div>
+                            <div class="case-pillar case-pillar--impact">
+                                <span class="case-pillar__label">The Impact</span>
+                                <p>Vogue cover. Fashion Week invitations. A crossover audience that cemented her as a cultural icon beyond genre — globally recognized, commercially elevated.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-card reveal" id="case2">
+                    <div class="case-card__img">
+                        <img src="jonbatiste.png" alt="Jon Batiste – Grammy Campaign" />
+                        <div class="case-card__img-overlay"></div>
+                    </div>
+                    <div class="case-card__body">
+                        <span class="case-card__cat">Music &nbsp;×&nbsp; Film</span>
+                        <h3 class="case-card__title">Jon Batiste<br /><em>× Grammy Moment</em></h3>
+                        <div class="case-card__content">
+                            <div class="case-pillar">
+                                <span class="case-pillar__label">The Challenge</span>
+                                <p>Elevate Jon Batiste — already acclaimed — into a household name across music, film, and cultural discourse simultaneously.</p>
+                            </div>
+                            <div class="case-pillar">
+                                <span class="case-pillar__label">The Strategy</span>
+                                <p>Synchronized Oscar nomination (Soul) with Grammy campaign for "We Are." Cross-pollinated audiences through strategic press placements and curated media appearances.</p>
+                            </div>
+                            <div class="case-pillar case-pillar--impact">
+                                <span class="case-pillar__label">The Impact</span>
+                                <p>5 Grammy wins in one night. Global media coverage across entertainment, culture, and mainstream press. A career-defining evening amplified into a movement.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-card reveal" id="case3">
+                    <div class="case-card__img">
+                        <img src="client-patmcgrath.jpg" alt="Netflix Brand Partnership" />
+                        <div class="case-card__img-overlay"></div>
+                    </div>
+                    <div class="case-card__body">
+                        <span class="case-card__cat">Entertainment &nbsp;×&nbsp; Brand</span>
+                        <h3 class="case-card__title">Netflix<br /><em>× Chamber Group</em></h3>
+                        <div class="case-card__content">
+                            <div class="case-pillar">
+                                <span class="case-pillar__label">The Challenge</span>
+                                <p>Help Netflix establish cultural credibility in music and entertainment PR — not just as a streaming service, but as an authentic creative partner.</p>
+                            </div>
+                            <div class="case-pillar">
+                                <span class="case-pillar__label">The Strategy</span>
+                                <p>Positioned Netflix original content within artist PR narratives — making the platform a story within the story. Coordinated talent-driven press campaigns around key releases.</p>
+                            </div>
+                            <div class="case-pillar case-pillar--impact">
+                                <span class="case-pillar__label">The Impact</span>
+                                <p>Culturally authentic coverage across music and entertainment press. A sustainable brand partnership that outlived individual campaigns and set the template for future collaborations.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <div class="cta-banner reveal">
+        <div class="cta-banner__inner">
+            <p class="cta-banner__line">Every seat is front row when you're with us.</p>
+            <a href="#contact" class="btn btn--gold-outline magnetic">Start Your Campaign &nbsp;→</a>
+        </div>
+    </div>
+
+    <!-- LIFESTYLE SPLIT -->
+    <section class="lifestyle" id="lifestyle">
+        <div class="lifestyle__image">
+            <img src="img-work.png" alt="Chamber Group editorial PR" class="parallax-img" data-speed="0.15" />
+            <div class="lifestyle__image-glow"></div>
+        </div>
+        <div class="lifestyle__content reveal">
+            <div class="label-group">
+                <div class="label-line"></div>
+                <span class="section-eyebrow">Lifestyle Marketing</span>
+            </div>
+            <h2 class="section-title">Every Seat is<br /><em>Front Row.</em></h2>
+            <p>We don't just open doors — we ensure our clients walk through the right ones, at the right time, in the right light. From red carpets to Fashion Week, we strategically position our clients at the cultural moments that define relevance.</p>
+            <ul class="lifestyle__list">
+                <li>✦ Red Carpet Placement &amp; Management</li>
+                <li>✦ Fashion Week &amp; Editorial Access</li>
+                <li>✦ Celebrity &amp; VIP Coordination</li>
+                <li>✦ Luxury Brand Alignments</li>
+                <li>✦ Cultural Event Positioning</li>
+            </ul>
+            <a href="#contact" class="btn btn--gold magnetic" style="margin-top:2.5rem;">Work With Us</a>
+        </div>
+    </section>
+
+    <!-- EVENTS SPLIT -->
+    <section class="events" id="events">
+        <div class="events__content reveal">
+            <div class="label-group">
+                <div class="label-line"></div>
+                <span class="section-eyebrow">Event Production</span>
+            </div>
+            <h2 class="section-title">We Produce Moments<br /><em>Culture Remembers.</em></h2>
+            <p>Focused on our clients' core objectives, we engineer experiences that don't just drive engagement — they become the story. Every component: Production, PR, Social — aligned from the first meeting, not afterthought.</p>
+            <ul class="lifestyle__list">
+                <li>✦ End-to-End Event Production</li>
+                <li>✦ Press &amp; Media Coordination</li>
+                <li>✦ Experiential Activations</li>
+                <li>✦ Multi-Platform Social Integration</li>
+                <li>✦ Post-Event Earned Media Coverage</li>
+            </ul>
+            <a href="#contact" class="btn btn--gold magnetic" style="margin-top:2.5rem;">Plan Your Event</a>
+        </div>
+        <div class="events__image">
+            <img src="img-screen3.png" alt="Chamber Group event production" class="parallax-img" data-speed="0.12" />
+            <div class="events__image-glow"></div>
+        </div>
+    </section>
+
+    <!-- OUR STORY -->
+    <section class="our-story" id="our-story">
+        <div class="container">
+            <div class="our-story__header reveal">
+                <div class="label-line"></div>
+                <span class="section-eyebrow">Our Portfolio</span>
+                <h2 class="section-title">A Gilt-Edged <em>Legacy</em></h2>
+                <p class="our-story__subhead">"The hallmarks of our accomplishments are measured not just in campaigns, but in the permanent cultural footprint we leave behind."</p>
+            </div>
+            <div class="our-story__grid">
+                <div class="our-story__text reveal">
+                    <p>Strategic campaigns have been executed on behalf of industrial giant <strong>Ford Lincoln</strong>, media leaders <strong>TIME Inc.</strong>, <strong>Essence Magazine</strong> and the Essence Music Festival in New Orleans; spirit innovators <strong>Belvedere Moët Hennessy</strong> and <strong>Bacardi</strong>; fashion pacesetters <strong>Versace</strong> and <strong>Gucci</strong>; premium networks <strong>HBO</strong> and <strong>Starz</strong>; and entertainment powerhouse <strong>Netflix</strong>.</p>
+                    <p style="margin-top:1.4rem;">Sports clients span from <strong>Jamal Crawford</strong> and <strong>Chris Paul</strong> to the <strong>National Hockey League</strong>. Music, film, fashion, publishing, and post-modern lifestyle — all on the table, all at the highest level.</p>
+                    <p style="margin-top:1.4rem;">Two decades in, Chris Chambers has amassed a network of connections in pop culture that no run-of-the-mill PR firm could possibly replicate.</p>
+                    <a href="#contact" class="btn btn--gold magnetic" style="margin-top:2.5rem;">Start Your Campaign</a>
+                </div>
+                <div class="our-story__image reveal">
+                    <img src="about-story.png" alt="Chamber Group – portfolio" />
+                    <div class="our-story__image-glow"></div>
+                </div>
+            </div>
+            <div class="our-story__clients reveal">
+                <span class="our-story__clients-label">Corporate &amp; Brand Partners</span>
+                <div class="our-story__clients-grid">
+                    <div class="story-badge">Ford Lincoln</div>
+                    <div class="story-badge">TIME Inc.</div>
+                    <div class="story-badge">Essence</div>
+                    <div class="story-badge">Netflix</div>
+                    <div class="story-badge">HBO</div>
+                    <div class="story-badge">Starz</div>
+                    <div class="story-badge">Versace</div>
+                    <div class="story-badge">Gucci</div>
+                    <div class="story-badge">Bacardi</div>
+                    <div class="story-badge">Belvedere</div>
+                    <div class="story-badge">NHL</div>
+                    <div class="story-badge">Akil Productions</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="team__header reveal">
+                <div class="label-line"></div>
+                <span class="section-eyebrow">The People Behind The Work</span>
+                <h2 class="section-title">Chris's <em>Team</em></h2>
+            </div>
+            <div class="team__grid">
+
+                <div class="team-card reveal tilt-card">
+                    <div class="team-card__img">
+                        <img src="team-shannon.png" alt="Shannon Atran" />
+                        <div class="team-card__overlay"></div>
+                    </div>
+                    <div class="team-card__info">
+                        <h3 class="team-card__name">Shannon Atran</h3>
+                        <span class="team-card__title">Director of Public Relations</span>
+                    </div>
+                </div>
+
+                <div class="team-card reveal tilt-card">
+                    <div class="team-card__img">
+                        <img src="team-melissa.png" alt="Melissa Charles" />
+                        <div class="team-card__overlay"></div>
+                    </div>
+                    <div class="team-card__info">
+                        <h3 class="team-card__name">Melissa Charles</h3>
+                        <span class="team-card__title">Head of Brands &amp; Lifestyles</span>
+                    </div>
+                </div>
+
+                <div class="team-card reveal tilt-card">
+                    <div class="team-card__img">
+                        <img src="team-lydia.png" alt="Lydia Kanuga" />
+                        <div class="team-card__overlay"></div>
+                    </div>
+                    <div class="team-card__info">
+                        <h3 class="team-card__name">Lydia Kanuga</h3>
+                        <span class="team-card__title">Vice President, Media Relations</span>
+                    </div>
+                </div>
+
+                <div class="team-card reveal tilt-card">
+                    <div class="team-card__img">
+                        <img src="team-edwin.png" alt="Edwin Tetteh" />
+                        <div class="team-card__overlay"></div>
+                    </div>
+                    <div class="team-card__info">
+                        <h3 class="team-card__name">Edwin Tetteh</h3>
+                        <span class="team-card__title">Public Relations Manager</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CLIENTS -->
+    <section class="clients" id="clients">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="label-line"></div>
+                <span class="section-eyebrow">Our Clients</span>
+                <h2 class="section-title">A Roster of <em>Icons</em></h2>
+                <p class="section-desc">From platinum-selling artists and cultural tastemakers to global brands and professional athletes — the Chamber Group roster is a testament to our reach and reputation.</p>
+            </div>
+
+            <!-- Filter tabs -->
+            <div class="client-filters reveal" id="clientFilters">
+                <button class="client-filter active" data-filter="all" id="filterAll">All Clients</button>
+                <button class="client-filter" data-filter="music" id="filterMusic">Music</button>
+                <button class="client-filter" data-filter="film-tv" id="filterFilm">Film &amp; TV</button>
+                <button class="client-filter" data-filter="fashion" id="filterFashion">Fashion</button>
+                <button class="client-filter" data-filter="sports" id="filterSports">Sports</button>
+            </div>
+
+            <!-- Featured hero client -->
+            <div class="client-featured reveal" data-cat="music" id="featuredClient">
+                <div class="client-featured__img">
+                    <img src="client-erykah.jpg" alt="Erykah Badu – Vogue Cover" />
+                </div>
+                <div class="client-featured__info">
+                    <span class="client-cat">Music</span>
+                    <h3 class="client-featured__name">Erykah Badu</h3>
+                    <p class="client-featured__desc">The Queen of Neo-Soul — immortalized on the cover of <em>Vogue</em>. The Chamber Group positioned Erykah at the precise intersection of music, fashion, and cultural dialogue, at the precise moment the world was ready to receive her there.</p>
+                    <div class="client-featured__tags">
+                        <span>Vogue Cover</span>
+                        <span>Brand Alignment</span>
+                        <span>Media Strategy</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Client masonry grid -->
+            <div class="clients__masonry reveal" id="clientMasonry">
+
+                <div class="client-card tilt-card" data-cat="music">
+                    <div class="client-card__img">
+                        <img src="client-usher.webp" alt="Usher" />
+                        <div class="client-card__overlay">
+                            <span class="client-card__cat">Music</span>
+                            <span class="client-card__name">Usher</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="client-card tilt-card" data-cat="music">
+                    <div class="client-card__img">
+                        <img src="client-mariah.jpg" alt="Mariah Carey" />
+                        <div class="client-card__overlay">
+                            <span class="client-card__cat">Music</span>
+                            <span class="client-card__name">Mariah Carey</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="client-card tilt-card" data-cat="music">
+                    <div class="client-card__img">
+                        <img src="client-bigsean.jpg" alt="Big Sean" />
+                        <div class="client-card__overlay">
+                            <span class="client-card__cat">Music</span>
+                            <span class="client-card__name">Big Sean</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="client-card tilt-card" data-cat="music">
+                    <div class="client-card__img">
+                        <img src="Teyana-Taylor.png" alt="Teyana Taylor" />
+                        <div class="client-card__overlay">
+                            <span class="client-card__cat">Music · Fashion</span>
+                            <span class="client-card__name">Teyana Taylor</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="client-card tilt-card" data-cat="fashion">
+                    <div class="client-card__img">
+                        <img src="naomi-campbell.png" alt="Naomi Campbell" />
+                        <div class="client-card__overlay">
+                            <span class="client-card__cat">Fashion · Model</span>
+                            <span class="client-card__name">Naomi Campbell</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="client-card tilt-card" data-cat="music">
+                    <div class="client-card__img">
+                        <img src="client-r73.png" alt="Lil Wayne" />
+                        <div class="client-card__overlay">
+                            <span class="client-card__cat">Music</span>
+                            <span class="client-card__name">Lil Wayne</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="client-card tilt-card" data-cat="fashion">
+                    <div class="client-card__img">
+                        <img src="jeremyoharris.png" alt="Jeremy O. Harris" />
+                        <div class="client-card__overlay">
+                            <span class="client-card__cat">Fashion · Theatre</span>
+                            <span class="client-card__name">Jeremy O. Harris</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="client-card tilt-card" data-cat="music">
+                    <div class="client-card__img">
+                        <img src="jonbatiste.png" alt="Jon Batiste" />
+                        <div class="client-card__overlay">
+                            <span class="client-card__cat">Music · Film</span>
+                            <span class="client-card__name">Jon Batiste</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="client-card tilt-card" data-cat="music">
+                    <div class="client-card__img">
+                        <img src="future.png" alt="Future" />
+                        <div class="client-card__overlay">
+                            <span class="client-card__cat">Music</span>
+                            <span class="client-card__name">Future</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="client-card tilt-card" data-cat="music">
+                    <div class="client-card__img">
+                        <img src="client-r82.png" alt="Drake" />
+                        <div class="client-card__overlay">
+                            <span class="client-card__cat">Music</span>
+                            <span class="client-card__name">Drake</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="client-card tilt-card" data-cat="music">
+                    <div class="client-card__img">
+                        <img src="client-r80.png" alt="Toni Braxton" />
+                        <div class="client-card__overlay">
+                            <span class="client-card__cat">Music</span>
+                            <span class="client-card__name">Toni Braxton</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="client-card tilt-card" data-cat="music">
+                    <div class="client-card__img">
+                        <img src="client-r84.png" alt="Saweetie" />
+                        <div class="client-card__overlay">
+                            <span class="client-card__cat">Music</span>
+                            <span class="client-card__name">Saweetie</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- MEDIA / PRESS HIGHLIGHTS -->
+    <section class="media" id="media">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="label-line"></div>
+                <span class="section-eyebrow">In The Media</span>
+                <h2 class="section-title">Press &amp; <em>Coverage</em></h2>
+                <p class="section-desc">A curated selection of campaigns, appearances, and cultural moments — as seen through the lens of the world's most influential media.</p>
+            </div>
+
+            <div class="media__carousel reveal" id="mediaCarousel">
+                <div class="media__track" id="mediaTrack">
+
+                    <div class="media-card" data-video="D0lGFEV144M">
+                        <div class="media-card__thumb">
+                            <img src="client-slide1.png" alt="Pat McGrath" loading="lazy" />
+                            <div class="media-card__overlay">
+                                <div class="media-card__play">
+                                    <svg viewBox="0 0 60 60" fill="none">
+                                        <circle cx="30" cy="30" r="29" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                        <polygon points="24,18 44,30 24,42" fill="currentColor"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="media-card__info">
+                            <span class="media-card__cat">Fashion</span>
+                            <h4 class="media-card__name">Pat McGrath</h4>
+                        </div>
+                    </div>
+
+                    <div class="media-card" data-video="g7PLGJjd9vQ">
+                        <div class="media-card__thumb">
+                            <img src="client-mariah.jpg" alt="Mariah Carey" loading="lazy" />
+                            <div class="media-card__overlay">
+                                <div class="media-card__play">
+                                    <svg viewBox="0 0 60 60" fill="none">
+                                        <circle cx="30" cy="30" r="29" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                        <polygon points="24,18 44,30 24,42" fill="currentColor"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="media-card__info">
+                            <span class="media-card__cat">Music</span>
+                            <h4 class="media-card__name">Mariah Carey</h4>
+                        </div>
+                    </div>
+
+                    <div class="media-card" data-video="PfHByUjd4g8">
+                        <div class="media-card__thumb">
+                            <img src="jonbatiste.png" alt="Jon Batiste" loading="lazy" />
+                            <div class="media-card__overlay">
+                                <div class="media-card__play">
+                                    <svg viewBox="0 0 60 60" fill="none">
+                                        <circle cx="30" cy="30" r="29" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                        <polygon points="24,18 44,30 24,42" fill="currentColor"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="media-card__info">
+                            <span class="media-card__cat">Music · Film</span>
+                            <h4 class="media-card__name">Jon Batiste</h4>
+                        </div>
+                    </div>
+
+                    <div class="media-card" data-video="pbyLa9TZ4xc">
+                        <div class="media-card__thumb">
+                            <img src="client-slide3.png" alt="Taylor Momsen" loading="lazy" />
+                            <div class="media-card__overlay">
+                                <div class="media-card__play">
+                                    <svg viewBox="0 0 60 60" fill="none">
+                                        <circle cx="30" cy="30" r="29" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                        <polygon points="24,18 44,30 24,42" fill="currentColor"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="media-card__info">
+                            <span class="media-card__cat">Music</span>
+                            <h4 class="media-card__name">Taylor Momsen</h4>
+                        </div>
+                    </div>
+
+                    <div class="media-card" data-video="xsf2kB0hmHw">
+                        <div class="media-card__thumb">
+                            <img src="client-video8.png" alt="Coodie and Chike" loading="lazy" />
+                            <div class="media-card__overlay">
+                                <div class="media-card__play">
+                                    <svg viewBox="0 0 60 60" fill="none">
+                                        <circle cx="30" cy="30" r="29" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                        <polygon points="24,18 44,30 24,42" fill="currentColor"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="media-card__info">
+                            <span class="media-card__cat">Film · TV</span>
+                            <h4 class="media-card__name">Coodie &amp; Chike</h4>
+                        </div>
+                    </div>
+
+                    <div class="media-card" data-video="_obC2fhS3z4">
+                        <div class="media-card__thumb">
+                            <img src="client-r77.png" alt="The Lobby Boyz" loading="lazy" />
+                            <div class="media-card__overlay">
+                                <div class="media-card__play">
+                                    <svg viewBox="0 0 60 60" fill="none">
+                                        <circle cx="30" cy="30" r="29" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                        <polygon points="24,18 44,30 24,42" fill="currentColor"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="media-card__info">
+                            <span class="media-card__cat">Music</span>
+                            <h4 class="media-card__name">The Lobby Boyz</h4>
+                        </div>
+                    </div>
+
+                    <div class="media-card" data-video="1oGMyx0ZZhg">
+                        <div class="media-card__thumb">
+                            <img src="client-r80.png" alt="Toni Braxton" loading="lazy" />
+                            <div class="media-card__overlay">
+                                <div class="media-card__play">
+                                    <svg viewBox="0 0 60 60" fill="none">
+                                        <circle cx="30" cy="30" r="29" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                        <polygon points="24,18 44,30 24,42" fill="currentColor"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="media-card__info">
+                            <span class="media-card__cat">Music</span>
+                            <h4 class="media-card__name">Toni Braxton</h4>
+                        </div>
+                    </div>
+
+                    <div class="media-card" data-video="kon_hc5qEvw">
+                        <div class="media-card__thumb">
+                            <img src="client-r84.png" alt="Sevyn Streeter" loading="lazy" />
+                            <div class="media-card__overlay">
+                                <div class="media-card__play">
+                                    <svg viewBox="0 0 60 60" fill="none">
+                                        <circle cx="30" cy="30" r="29" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                        <polygon points="24,18 44,30 24,42" fill="currentColor"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="media-card__info">
+                            <span class="media-card__cat">Music</span>
+                            <h4 class="media-card__name">Sevyn Streeter</h4>
+                        </div>
+                    </div>
+
+                    </div>
+
+                    <!-- New videos from thechambergroup.com/clients/ -->
+
+                    <div class="media-card" data-video="FXGfmntaUJI">
+                        <div class="media-card__thumb">
+                            <img src="https://i.ytimg.com/vi/FXGfmntaUJI/hqdefault.jpg" alt="Erykah Badu – Tamron Hall Show" loading="lazy" />
+                            <div class="media-card__overlay">
+                                <div class="media-card__play">
+                                    <svg viewBox="0 0 60 60" fill="none">
+                                        <circle cx="30" cy="30" r="29" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                        <polygon points="24,18 44,30 24,42" fill="currentColor"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="media-card__info">
+                            <span class="media-card__cat">Music · Press</span>
+                            <h4 class="media-card__name">Erykah Badu</h4>
+                        </div>
+                    </div>
+
+                    <div class="media-card" data-video="7Pli-I758fs">
+                        <div class="media-card__thumb">
+                            <img src="https://i.ytimg.com/vi/7Pli-I758fs/hqdefault.jpg" alt="Jon Batiste – GQ" loading="lazy" />
+                            <div class="media-card__overlay">
+                                <div class="media-card__play">
+                                    <svg viewBox="0 0 60 60" fill="none">
+                                        <circle cx="30" cy="30" r="29" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                        <polygon points="24,18 44,30 24,42" fill="currentColor"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="media-card__info">
+                            <span class="media-card__cat">Music · Press</span>
+                            <h4 class="media-card__name">Jon Batiste × GQ</h4>
+                        </div>
+                    </div>
+
+                    <div class="media-card" data-video="LQWOcDkC_KE">
+                        <div class="media-card__thumb">
+                            <img src="https://i.ytimg.com/vi/LQWOcDkC_KE/hqdefault.jpg" alt="Mariah Carey – BET Awards" loading="lazy" />
+                            <div class="media-card__overlay">
+                                <div class="media-card__play">
+                                    <svg viewBox="0 0 60 60" fill="none">
+                                        <circle cx="30" cy="30" r="29" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                        <polygon points="24,18 44,30 24,42" fill="currentColor"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="media-card__info">
+                            <span class="media-card__cat">Music · Events</span>
+                            <h4 class="media-card__name">Mariah Carey × BET</h4>
+                        </div>
+                    </div>
+
+                    <div class="media-card" data-video="mufvhuncVY8">
+                        <div class="media-card__thumb">
+                            <img src="https://i.ytimg.com/vi/mufvhuncVY8/hqdefault.jpg" alt="Lil Wayne – FOX Sports" loading="lazy" />
+                            <div class="media-card__overlay">
+                                <div class="media-card__play">
+                                    <svg viewBox="0 0 60 60" fill="none">
+                                        <circle cx="30" cy="30" r="29" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                        <polygon points="24,18 44,30 24,42" fill="currentColor"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="media-card__info">
+                            <span class="media-card__cat">Music · Sports</span>
+                            <h4 class="media-card__name">Lil Wayne × FOX Sports</h4>
+                        </div>
+                    </div>
+
+                    <div class="media-card" data-video="mjnMEhX75UI">
+                        <div class="media-card__thumb">
+                            <img src="https://i.ytimg.com/vi/mjnMEhX75UI/hqdefault.jpg" alt="Big Sean – The Daily Show" loading="lazy" />
+                            <div class="media-card__overlay">
+                                <div class="media-card__play">
+                                    <svg viewBox="0 0 60 60" fill="none">
+                                        <circle cx="30" cy="30" r="29" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                        <polygon points="24,18 44,30 24,42" fill="currentColor"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="media-card__info">
+                            <span class="media-card__cat">Music · Press</span>
+                            <h4 class="media-card__name">Big Sean × Daily Show</h4>
+                        </div>
+                    </div>
+
+                    <div class="media-card" data-video="98Im1Wt_kzc">
+                        <div class="media-card__thumb">
+                            <img src="https://i.ytimg.com/vi/98Im1Wt_kzc/hqdefault.jpg" alt="Zara Larsson – The Ellen Show" loading="lazy" />
+                            <div class="media-card__overlay">
+                                <div class="media-card__play">
+                                    <svg viewBox="0 0 60 60" fill="none">
+                                        <circle cx="30" cy="30" r="29" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+                                        <polygon points="24,18 44,30 24,42" fill="currentColor"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="media-card__info">
+                            <span class="media-card__cat">Music · Press</span>
+                            <h4 class="media-card__name">Zara Larsson × Ellen</h4>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="media__carousel-controls">
+                    <button class="carousel-btn" id="carouselPrev" aria-label="Previous">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 18l-6-6 6-6"/></svg>
+                    </button>
+                    <div class="carousel-dots" id="carouselDots"></div>
+                    <button class="carousel-btn" id="carouselNext" aria-label="Next">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18l6-6-6-6"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Brand logos -->
+            <div class="brand-logos reveal">
+                <span class="brand-logos__label">As Seen In &amp; Partners</span>
+                <div class="brand-logos__row">
+                    <img src="logo-netflix.jpg" alt="Netflix" class="brand-logo" />
+                    <img src="logo-redbull.jpg" alt="Red Bull" class="brand-logo" />
+                    <img src="logo-starz.jpg" alt="Starz" class="brand-logo" />
+                    <img src="logo-bet.png" alt="BET" class="brand-logo" />
+                    <img src="logo-b3.png" alt="Partner" class="brand-logo" />
+                    <img src="logo-b5.png" alt="Partner" class="brand-logo" />
+                    <img src="logo-b6.png" alt="Partner" class="brand-logo" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="container contact__inner">
+            <div class="contact__left reveal">
+                <div class="label-group">
+                    <div class="label-line"></div>
+                    <span class="section-eyebrow">Let's Connect</span>
+                </div>
+                <h2 class="section-title">Your Next Chapter<br /><em>Starts Here.</em></h2>
+                <p>Whether you're a rising star or a global brand, The Chamber Group delivers the strategy, relationships, and execution to make you impossible to ignore. One conversation changes everything.</p>
+                <div class="contact__info">
+                    <a href="mailto:info@thechambergroup.com" class="contact__detail">✉ info@thechambergroup.com</a>
+                    <a href="https://www.instagram.com/thechambergroup_experience/" target="_blank"
+                        class="contact__detail">◈ @thechambergroup_experience</a>
+                    <span class="contact__detail">◈ 80 Broad Street, 5th Floor, New York, NY 10004</span>
+                </div>
+            </div>
+            <form class="contact__form reveal" id="contactForm" novalidate>
+                <div class="form-group">
+                    <input type="text" id="formName" placeholder="Your Name" required autocomplete="name" />
+                    <label for="formName">Your Name</label>
+                    <div class="form-group__line"></div>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="formEmail" placeholder="Email Address" required autocomplete="email" />
+                    <label for="formEmail">Email Address</label>
+                    <div class="form-group__line"></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" id="formCompany" placeholder="Brand / Company" autocomplete="organization" />
+                        <label for="formCompany">Brand / Company</label>
+                        <div class="form-group__line"></div>
+                    </div>
+                    <div class="form-group">
+                        <select id="formType">
+                            <option value="" disabled selected>Service Interest</option>
+                            <option>Brand Strategy</option>
+                            <option>Public Relations</option>
+                            <option>Talent &amp; Celebrity Alignment</option>
+                            <option>Event Production</option>
+                            <option>Cultural Marketing</option>
+                            <option>Crisis Communications</option>
+                            <option>Other</option>
+                        </select>
+                        <label for="formType">Service Interest</label>
+                        <div class="form-group__line"></div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <textarea id="formMessage" placeholder="Tell us about your vision and goals..." rows="4"></textarea>
+                    <label for="formMessage">Your Vision</label>
+                    <div class="form-group__line"></div>
+                </div>
+                <button type="submit" class="btn btn--gold btn--full magnetic" id="formSubmit">Send Inquiry</button>
+                <p class="form-success" id="formSuccess">✦ Your inquiry has been received. We'll be in touch within 24–48 hours.</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <img src="logo.png" alt="The Chamber Group" class="footer__logo-img" />
+                <p class="footer__tagline">Where PR Meets Cultural Power.</p>
+            </div>
+            <div class="footer__nav">
+                <h4 class="footer__nav-title">Navigate</h4>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#work">Case Studies</a>
+                <a href="#clients">Clients</a>
+                <a href="#media">Media</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer__contact">
+                <h4 class="footer__nav-title">Reach Us</h4>
+                <a href="mailto:info@thechambergroup.com">info@thechambergroup.com</a>
+                <span>80 Broad Street, 5th Floor</span>
+                <span>New York, NY 10004</span>
+            </div>
+            <div class="footer__social">
+                <h4 class="footer__nav-title">Follow</h4>
+                <div class="footer__social-links">
+                    <a href="https://www.instagram.com/thechambergroup_experience/" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="2" y="2" width="20" height="20" rx="5" />
+                            <circle cx="12" cy="12" r="5" />
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                        </svg>
+                        Instagram
+                    </a>
+                    <a href="https://twitter.com/thechambergroup" target="_blank" rel="noopener" aria-label="Twitter / X" class="social-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.74l7.73-8.835L2.018 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z" />
+                        </svg>
+                        Twitter / X
+                    </a>
+                    <a href="https://www.facebook.com/ChamberGroup" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                        </svg>
+                        Facebook
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>© 2026 The Chamber Group. All Rights Reserved. | <a href="#" style="color: inherit">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <!-- VIDEO MODAL -->
+    <div class="video-modal" id="videoModal" role="dialog" aria-modal="true" aria-label="Video player">
+        <div class="video-modal__backdrop" id="modalBackdrop"></div>
+        <div class="video-modal__content">
+            <button class="video-modal__close" id="modalClose" aria-label="Close video">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+            </button>
+            <div class="video-modal__frame" id="modalFrame"></div>
+        </div>
+    </div>
+
+    <!-- CHAMBER AI -->
+    <div class="chatbot" id="chatbot">
+        <button class="chatbot__toggle" id="chatbotToggle" aria-label="Open Chamber AI">
+            <span class="chatbot__toggle-icon chatbot__toggle-icon--open">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/>
+                </svg>
+            </span>
+            <span class="chatbot__toggle-icon chatbot__toggle-icon--close" style="display:none;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+            </span>
+            <span class="chatbot__label">Chamber AI</span>
+        </button>
+        <div class="chatbot__window" id="chatbotWindow">
+            <div class="chatbot__header">
+                <div class="chatbot__header-info">
+                    <div class="chatbot__avatar">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <strong>Chamber AI</strong>
+                        <span class="chatbot__status">● Online · Strategic Advisor</span>
+                    </div>
+                </div>
+                <button class="chatbot__close" id="chatbotClose" aria-label="Close chat">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
+                </button>
+            </div>
+            <div class="chatbot__messages" id="chatMessages">
+                <div class="chatbot__msg chatbot__msg--bot">
+                    <div class="chatbot__bubble">Hey! 👋 I'm <strong>Chamber AI</strong> — your friendly guide to everything The Chamber Group.<br><br>Whether you want to learn about our work, explore services, or you're ready to start something big — I've got you! What would you like to know? 😊</div>
+                    <div class="chatbot__time">Just now</div>
+                </div>
+                <div class="chatbot__quick-replies" id="quickReplies">
+                    <button class="quick-reply" data-msg="I want to start a campaign">🚀 Start a Campaign</button>
+                    <button class="quick-reply" data-msg="What services do you offer?">💼 Our Services</button>
+                    <button class="quick-reply" data-msg="Show me your client work">⭐ Client Work</button>
+                    <button class="quick-reply" data-msg="How do I contact you?">📞 Contact Us</button>
+                </div>
+            </div>
+            <div class="chatbot__input-area">
+                <input type="text" id="chatInput" class="chatbot__input" placeholder="Ask Chamber AI anything…" />
+                <button class="chatbot__send" id="chatSend" aria-label="Send">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="22" y1="2" x2="11" y2="13" /><polygon points="22 2 15 22 11 13 2 9 22 2" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
