@@ -2462,6 +2462,64 @@ section {
 /* ============================================================
    RESPONSIVENESS
    ============================================================ */
+/* ============================================================
+   RESPONSIVE — MOBILE-FIRST OVERHAUL
+   iOS · Android · Touch device polish
+   ============================================================ */
+
+/* ── GLOBAL TOUCH FIXES ────────────────────────────────────── */
+
+/* Remove tap highlight on iOS/Android */
+* { -webkit-tap-highlight-color: transparent; }
+
+/* Restore pointer cursor on touch devices */
+@media (hover: none) {
+    body { cursor: auto; }
+    .cursor, .cursor-follower { display: none !important; }
+    a, button, .btn, .nav__link, .client-card,
+    .quick-reply, .media-card { cursor: pointer; }
+    /* Buttons need a real cursor */
+    .btn { cursor: pointer !important; }
+    .nav__link { cursor: pointer !important; }
+}
+
+/* iOS momentum scroll on any scroll containers */
+.chatbot__messages,
+.nav__links {
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Prevent iOS from zooming in on inputs */
+input, textarea, select {
+    font-size: 16px !important;
+}
+
+/* Safe area insets for notched phones (iPhone X+) */
+.nav {
+    padding-left: max(3rem, env(safe-area-inset-left));
+    padding-right: max(3rem, env(safe-area-inset-right));
+}
+.chatbot__container {
+    bottom: max(2rem, calc(env(safe-area-inset-bottom) + 1.5rem));
+    right: max(1.5rem, env(safe-area-inset-right));
+}
+footer {
+    padding-bottom: max(3rem, env(safe-area-inset-bottom));
+}
+
+/* Disable heavy effects on low-power / reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+    .hero__canvas { display: none; }
+    .hero__grain { display: none; }
+    .reveal { opacity: 1; transform: none; }
+    .reveal-hero { opacity: 1; transform: none; }
+}
+
+/* ── 1280px ─────────────────────────────────────────────────── */
 @media (max-width: 1280px) {
     .work__grid { grid-template-columns: 1fr; }
     .case-card__img { max-height: 320px; }
@@ -2469,6 +2527,7 @@ section {
     .services__grid { grid-template-columns: repeat(2, 1fr); }
 }
 
+/* ── 1100px ─────────────────────────────────────────────────── */
 @media (max-width: 1100px) {
     .about__grid { grid-template-columns: 80px 1fr; }
     .about__stats { grid-column: 1 / -1; }
@@ -2480,6 +2539,7 @@ section {
     .footer__inner { grid-template-columns: 1fr 1fr; gap: 3rem; }
 }
 
+/* ── 900px ──────────────────────────────────────────────────── */
 @media (max-width: 900px) {
     .lifestyle, .events { grid-template-columns: 1fr; }
     .lifestyle__image, .events__image { min-height: 50vw; }
@@ -2494,26 +2554,245 @@ section {
     .about__grid { grid-template-columns: 1fr; }
     .about__label { display: none; }
     .cta-banner__inner { flex-direction: column; align-items: flex-start; }
+
+    /* Case card stacks on tablet */
+    .case-card { grid-template-columns: 1fr; }
+    .case-card__img { max-height: 55vw; }
 }
 
+/* ── 768px (most phones landscape / small tablets) ──────────── */
+@media (max-width: 768px) {
+    /* Typography fluid clamp adjustments */
+    .section-title { font-size: clamp(2rem, 7vw, 3rem); }
+    .hero__headline { font-size: clamp(2.4rem, 10vw, 4.5rem) !important; }
+    .hero__sub { font-size: clamp(0.85rem, 3.5vw, 1.1rem); }
+
+    /* Nav padding tightened */
+    .nav { padding: 1.2rem 1.5rem; }
+    .nav.scrolled { padding: 0.9rem 1.5rem; }
+
+    /* Hero content breathing room */
+    .hero__content {
+        padding: 0 1.5rem;
+        padding-top: 7rem;
+        padding-bottom: 4rem;
+    }
+    .hero__headline { letter-spacing: 0.01em; }
+
+    /* Chatbot full-width on small screens */
+    .chatbot__window {
+        width: calc(100vw - 2rem);
+        max-width: 400px;
+        right: 1rem;
+        bottom: 5rem;
+    }
+    .chatbot__container {
+        right: 1rem;
+        bottom: 1.5rem;
+    }
+
+    /* Section header bottom margin */
+    .section-header { margin-bottom: 3rem; }
+
+    /* CTA banner text */
+    .cta-banner__text { font-size: clamp(1.5rem, 5vw, 2.5rem); }
+}
+
+/* ── 700px (most portrait phones) ──────────────────────────── */
 @media (max-width: 700px) {
-    .hero__content { padding: 0 1.5rem; padding-top: 8rem; padding-bottom: 4rem; }
+    /* Hero */
+    .hero__content {
+        padding: 0 1.5rem;
+        padding-top: 8rem;
+        padding-bottom: 4rem;
+    }
     .hero__stats { flex-wrap: wrap; gap: 1.5rem; }
     .hero__stat-divider { display: none; }
+    .hero__ctas { gap: 0.8rem; }
+
+    /* Disable heavy hero canvas animation on low-power mobile */
+    .hero__canvas { opacity: 0.4; }
+
+    /* Grids */
     .services__grid { grid-template-columns: 1fr; }
     .process__steps { grid-template-columns: 1fr; }
     .work__grid { grid-template-columns: 1fr; }
     .clients__masonry { grid-template-columns: repeat(3, 1fr); }
     .media__track { grid-template-columns: 1fr; }
-    .container { padding: 0 1.5rem; }
-    section { padding: 5rem 0; }
-    .chatbot__window { width: min(360px, calc(100vw - 2rem)); }
+
+    /* Spacing */
+    .container { padding: 0 1.25rem; }
+    section { padding: 4.5rem 0; }
+
+    /* Chatbot */
+    .chatbot__window {
+        width: calc(100vw - 1.5rem);
+        max-height: 70vh;
+    }
+    .chatbot__messages { max-height: calc(70vh - 160px); }
+
+    /* Footer */
     .footer__inner { grid-template-columns: 1fr; }
+
+    /* Case cards */
+    .case-card__body { padding: 2rem 1.5rem; }
+    .case-card__metrics { flex-wrap: wrap; gap: 1rem; }
+
+    /* Service cards */
+    .service-card { padding: 2rem 1.5rem; }
+
+    /* Process */
+    .process-step { padding: 1.5rem; }
+
+    /* Media card play button larger for touch */
+    .media-card__play svg { width: 48px; height: 48px; }
+
+    /* Team */
+    .team__grid { grid-template-columns: repeat(2, 1fr); }
 }
 
+/* ── 480px (small phones: iPhone SE, Galaxy A series) ──────── */
 @media (max-width: 480px) {
+    /* Clients */
     .clients__masonry { grid-template-columns: repeat(2, 1fr); }
+
+    /* Team single column */
     .team__grid { grid-template-columns: 1fr; }
-    .hero__ctas { flex-direction: column; }
-    .hero__ctas .btn { text-align: center; justify-content: center; }
+
+    /* Hero CTAs stack */
+    .hero__ctas { flex-direction: column; align-items: stretch; }
+    .hero__ctas .btn {
+        text-align: center;
+        justify-content: center;
+        width: 100%;
+    }
+
+    /* Hero text tighter */
+    .hero__headline { font-size: clamp(2rem, 11vw, 3rem) !important; }
+    .hero__stat-num { font-size: 1.4rem; }
+
+    /* Chatbot toggle nudge */
+    .chatbot__container { right: 1rem; bottom: 1rem; }
+    .chatbot__window {
+        width: calc(100vw - 1rem);
+        right: 0.5rem;
+    }
+
+    /* Quick replies wrap nicely */
+    .chatbot__quick-replies { flex-wrap: wrap; }
+    .quick-reply { font-size: 0.62rem; padding: 0.45rem 0.8rem; }
+
+    /* Section header */
+    .section-header { margin-bottom: 2.5rem; }
+
+    /* About stats */
+    .about__stats { grid-template-columns: repeat(2, 1fr); }
+
+    /* Loader bar smaller */
+    .loader__bar { width: 140px; }
+
+    /* Navbar logo size */
+    .nav__logo-img { height: 32px; }
+
+    /* Case study metrics single column */
+    .case-card__metrics { grid-template-columns: 1fr; }
+}
+
+/* ── 375px (iPhone Mini / tight phones) ────────────────────── */
+@media (max-width: 375px) {
+    .hero__headline { font-size: clamp(1.8rem, 12vw, 2.8rem) !important; }
+    .container { padding: 0 1rem; }
+    .nav { padding: 1rem 1rem; }
+    .nav.scrolled { padding: 0.8rem 1rem; }
+    .nav__logo-img { height: 28px; }
+    .clients__masonry { grid-template-columns: repeat(2, 1fr); gap: 0.6rem; }
+    section { padding: 3.5rem 0; }
+    .chatbot__toggle { width: 52px; height: 52px; }
+}
+
+/* ── TOUCH-SPECIFIC INTERACTIONS ────────────────────────────── */
+@media (hover: none) {
+    /* Remove hover-only transitions that don't fire on touch */
+    .btn:hover { transform: none; }
+    .nav__link--cta:hover { transform: none; }
+    .service-card:hover { transform: none; }
+    .client-card:hover { transform: none; }
+    .media-card:hover .media-card__overlay { opacity: 1; }
+
+    /* Always show play overlay on touch so users know it's clickable */
+    .media-card__overlay { opacity: 1 !important; background: rgba(0,0,0,0.35) !important; }
+
+    /* Make the play button always visible */
+    .media-card__play { opacity: 1 !important; }
+
+    /* Larger touch targets */
+    .nav__hamburger { padding: 10px; }
+    .chatbot__toggle { width: 60px; height: 60px; }
+    .quick-reply { padding: 0.55rem 1rem; }
+
+    /* Ensure form inputs are easy to tap */
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        min-height: 48px;
+        padding: 0.9rem 1.2rem;
+    }
+    textarea.form-group { min-height: 120px; }
+
+    /* Chat input easier to tap */
+    #chatInput { min-height: 44px; }
+    #chatSend { min-width: 44px; min-height: 44px; }
+
+    /* Carousel buttons larger */
+    .carousel-btn { width: 48px; height: 48px; }
+
+    /* Client filter buttons larger */
+    .client-filter { padding: 0.6rem 1.2rem; }
+}
+
+/* ── iOS SAFARI SPECIFIC FIXES ──────────────────────────────── */
+
+/* Fix 100vh on iOS Safari (address bar causes overflow) */
+.hero {
+    min-height: 100svh; /* svh = small viewport height, supported iOS 15.4+ */
+}
+/* Fallback for older iOS */
+@supports not (min-height: 100svh) {
+    .hero { min-height: -webkit-fill-available; }
+}
+
+/* Fix backdrop-filter for older WebKit */
+.nav.scrolled {
+    -webkit-backdrop-filter: blur(24px) saturate(180%);
+    backdrop-filter: blur(24px) saturate(180%);
+}
+.chatbot__window {
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    backdrop-filter: blur(20px) saturate(180%);
+}
+
+/* Prevent text size adjustment on rotation */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+/* Fix position:fixed during scroll on iOS */
+.chatbot__container { -webkit-transform: translateZ(0); transform: translateZ(0); }
+
+/* ── VIDEO MODAL MOBILE ──────────────────────────────────────── */
+@media (max-width: 700px) {
+    .modal__content {
+        width: 95vw;
+        padding: 1rem;
+    }
+    #modalFrame iframe {
+        width: 100%;
+        height: calc(95vw * 9 / 16); /* preserve 16:9 */
+        border-radius: 4px;
+    }
+    .modal__close {
+        top: 0.5rem;
+        right: 0.5rem;
+        width: 36px;
+        height: 36px;
+        font-size: 1.2rem;
+    }
 }

@@ -321,6 +321,14 @@ document.querySelectorAll('.media-card[data-video]').forEach(card => {
     goTo(0);
     prevBtn.addEventListener('click', () => goTo(current - 1));
     nextBtn.addEventListener('click', () => goTo(current + 1));
+
+    // Touch swipe support for iOS / Android
+    let touchStartX = 0;
+    track.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive: true });
+    track.addEventListener('touchend', e => {
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(dx) > 50) goTo(dx < 0 ? current + 1 : current - 1);
+    }, { passive: true });
 })();
 
 /* ── CLIENT FILTERS ──────────────────────────────────────────── */
